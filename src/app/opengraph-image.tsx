@@ -32,7 +32,7 @@ export default function OpenGraphImage() {
             fontSize: 28,
           }}
         >
-          www.califeri.dev
+          www.chryssaaliferi.com
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ fontSize: 96, letterSpacing: "-2px" }}>Chryssa Aliferi</div>
