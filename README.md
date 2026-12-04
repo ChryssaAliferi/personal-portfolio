@@ -1,6 +1,6 @@
-# califeri.dev
+# chryssaaliferi.com
 
-Source for [www.califeri.dev](https://www.califeri.dev), Chryssa Aliferi's personal site: home page with selected projects and writing, and a CV page.
+Source for [www.chryssaaliferi.com](https://www.chryssaaliferi.com) (formerly califeri.dev, which now redirects here), Chryssa Aliferi's personal site: home page with selected projects and writing, and a CV page.
 
 Built with Next.js (App Router), React, Tailwind CSS v4, and the RudderStack JavaScript SDK. Deployed on Vercel.
 
