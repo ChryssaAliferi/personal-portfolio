@@ -47,14 +47,34 @@ export const metadata: Metadata = {
 
 // Structured data so search engines can connect the site to the person
 // and her profiles.
+// The description and alternate names help AI tools tell her apart from
+// other people with a similar name (e.g. the artist Chryssa).
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${SITE_URL}/#person`,
   name: "Chryssa Aliferi",
+  alternateName: ["Χρύσα Αλειφέρη", "Chrysa Aliferi"],
   url: SITE_URL,
+  image: `${SITE_URL}/chryssa-aliferi.jpg`,
+  description:
+    "Product engineering leader in Athens. Product manager for RudderStack's SDKs, integrations and warehouse destinations; former Head of Mobile at Plum.",
   jobTitle: "Product Manager",
   worksFor: { "@type": "Organization", name: "RudderStack", url: "https://www.rudderstack.com" },
-  sameAs: socialLinks.filter(({ href }) => href.startsWith("https://")).map(({ href }) => href),
+  homeLocation: { "@type": "Place", name: "Athens, Greece" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Athens University of Economics and Business" },
+  knowsAbout: [
+    "Product management",
+    "Software development kits (SDKs)",
+    "Mobile engineering",
+    "Android",
+    "Customer data platforms",
+    "Engineering leadership",
+  ],
+  sameAs: [
+    ...socialLinks.filter(({ href }) => href.startsWith("https://")).map(({ href }) => href),
+    "https://theorg.com/org/rudderstack/org-chart/chryssa-aliferi",
+  ],
 };
 
 export default function RootLayout({
