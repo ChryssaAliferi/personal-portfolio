@@ -7,7 +7,7 @@ import { TrackedLink } from "@/components/TrackedLink";
 import { experiences } from "@/content/experience";
 
 const description =
-  "Work experience of Chryssa Aliferi: Product Manager and Engineering Manager at RudderStack, Head of Mobile at Plum, and Android engineering at Beat.";
+  "Work experience of Chryssa Aliferi since 2012: Product Manager and Engineering Manager at RudderStack, Android Lead to Head of Mobile and Technical Product Manager at Plum, and Android engineering at Beat.";
 
 export const metadata: Metadata = {
   title: "CV",
@@ -36,7 +36,7 @@ export default function CVPage() {
             EXPERIENCE
           </span>
           <h1 className="font-serif text-[28px] md:text-[40px] lg:text-[48px] text-[var(--text-primary)] tracking-[-0.5px] md:tracking-[-1px] leading-[1.2] md:leading-[1.1]">
-            A decade of building products,
+            Since 2012: building products,
             <br className="hidden sm:block" />
             <span className="sm:hidden"> </span>leading teams, and shipping software.
           </h1>
