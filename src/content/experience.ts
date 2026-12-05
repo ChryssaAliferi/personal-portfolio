@@ -9,6 +9,9 @@ export type Experience = {
   end: string | null;
   description: string[];
   current: boolean;
+  // Titles held within this one entry, oldest first, shown without their own
+  // dates (early-stage startups rarely fixed exact title-change dates).
+  progression?: string[];
 };
 
 export const experiences: Experience[] = [
@@ -50,12 +53,18 @@ export const experiences: Experience[] = [
     location: "On-site",
     start: "2019-06",
     end: "2023-09",
+    progression: [
+      "Android Lead Engineer",
+      "Android Chapter Lead",
+      "Head of Mobile",
+      "Technical Product Manager, Mobile Platform",
+    ],
     description: [
-      "Led the Mobile Platform team, overseeing both Android and iOS development.",
-      "Managed and mentored a growing team, expanding from an initial group to 24 engineers.",
+      "Joined as Android Lead Engineer and kick-started Plum's Android app; went on to lead the Android chapter.",
+      "As Head of Mobile, led the whole mobile engineering org, reporting to the VP of Engineering, and grew the Android and iOS teams from 8 to 12 engineers each (24 in total).",
       "Accountable for the architecture, tooling, mobile infrastructure, CI/CD processes, design system, security, and performance of Plum's mobile apps.",
-      "Initiated and kick-started the Android application development for Plum.",
       "Led the creation of the Plum Android Design System, adhering to Material Design principles.",
+      "After a reorg retired the Head of Mobile role, became Technical Product Manager for the Mobile Platform team.",
     ],
     current: false,
   },

@@ -11,6 +11,7 @@ export function ExperienceCard({
   end,
   description,
   current,
+  progression,
 }: Experience) {
   return (
     <div className="relative flex gap-4 md:gap-8 pb-10 md:pb-12 last:pb-0">
@@ -40,6 +41,16 @@ export function ExperienceCard({
               <span aria-hidden="true" className="text-[var(--text-muted)]">·</span>
               <span className="font-primary text-xs md:text-sm text-[var(--text-muted)]">{type}</span>
             </div>
+            {progression && progression.length > 1 && (
+              <ol aria-label={`Roles at ${company}, in order`} className="flex flex-wrap items-center gap-x-1.5 gap-y-1 mt-1">
+                {progression.map((title, index) => (
+                  <li key={title} className="flex items-center gap-1.5 font-primary text-xs md:text-sm text-[var(--text-secondary)]">
+                    {index > 0 && <span aria-hidden="true" className="text-[var(--text-muted)]">→</span>}
+                    {title}
+                  </li>
+                ))}
+              </ol>
+            )}
           </div>
           <div className="flex flex-col md:items-end gap-0.5 md:gap-1 mt-1 md:mt-0">
             <span className="font-primary text-xs md:text-sm text-[var(--text-secondary)]">{formatPeriod(start, end)}</span>
